@@ -336,7 +336,7 @@ if __name__ == "__main__":
     argparser.add_argument(
         "--model_predictions",
         type=str,
-        default="data\\judge_transformability\\sentiment_analysis_datasets.csv",
+        default="data/judge_transformability/sentiment_analysis_datasets.csv",
         help="Optional path to a JSON file containing model predictions for the same records, to include in the report",
     )
     argparser.add_argument(
